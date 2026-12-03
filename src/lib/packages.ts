@@ -105,12 +105,6 @@ export const PACKAGES: TripPackage[] = [
       { label: "26–28 Nov" },
       { label: "24–26 Des", note: "Periode Natal — konfirmasi dulu" },
     ],
-    earlyBird: {
-      dpIdr: 500000,
-      dpNormalIdr: 1000000,
-      until: "30 Nov 2026",
-      trips: "Trip Januari 2027",
-    },
   },
   {
     id: "malaysia",
@@ -131,8 +125,10 @@ export const PACKAGES: TripPackage[] = [
     accommodation: "Hotel bintang 2 area Kuala Lumpur",
     transport: "Transportasi publik",
     minPeople: 4,
-    // DP / pelunasan / refund Malaysia belum dikonfirmasi terpisah:
-    // tampilkan "Tanya via WA" (jangan salin aturan Singapura).
+    // DP normal Rp 1.000.000 (dulu DP normal Early Bird, promo berakhir
+    // 30 Nov 2026). Pelunasan/refund Malaysia belum dikonfirmasi terpisah:
+    // tanyakan via WhatsApp.
+    downPaymentIdr: 1000000,
     itinerary: [
       {
         day: 1,
@@ -164,12 +160,6 @@ export const PACKAGES: TripPackage[] = [
       { label: "5–7 Nov" },
       { label: "3–5 Des" },
     ],
-    earlyBird: {
-      dpIdr: 500000,
-      dpNormalIdr: 1000000,
-      until: "30 Nov 2026",
-      trips: "Trip Januari 2027",
-    },
   },
   {
     id: "dua-negara",
@@ -198,7 +188,9 @@ export const PACKAGES: TripPackage[] = [
     accommodation: "Hotel bintang 3",
     transport: "Transportasi publik",
     minPeople: 4,
-    // DP & tenggat pelunasan 2 Negara BELUM ditetapkan — tanya via WA.
+    // DP normal Rp 1.000.000 (dulu DP normal Early Bird, promo berakhir
+    // 30 Nov 2026). Tenggat pelunasan 2 Negara belum ditetapkan — tanya via WA.
+    downPaymentIdr: 1000000,
     itinerary: [
       {
         day: 1,
@@ -246,12 +238,6 @@ export const PACKAGES: TripPackage[] = [
       { label: "18–21 Nov" },
       { label: "16–19 Des" },
     ],
-    earlyBird: {
-      dpIdr: 500000,
-      dpNormalIdr: 1000000,
-      until: "30 Nov 2026",
-      trips: "Trip Januari 2027",
-    },
   },
 ];
 
@@ -286,7 +272,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: "Berapa DP dan bagaimana cara daftar?",
-    a: "DP Open Trip Singapura Rp 500.000 per orang selama Early Bird (normal Rp 1.000.000, berlaku sampai 30 Nov 2026 untuk trip Januari 2027), pelunasan paling lambat H-14, pembayaran via transfer bank atau QRIS. Untuk paket Malaysia dan 2 Negara, DP dan tenggat pelunasan silakan tanyakan via WhatsApp. Daftar via DM Instagram @opentrip_maya atau WhatsApp 0812 2829 0989.",
+    a: "DP Rp 1.000.000 per orang untuk semua paket (promo Early Bird sudah berakhir 30 Nov 2026), pembayaran via transfer bank atau QRIS. Pelunasan Singapura paling lambat H-14; pelunasan dan kebijakan pembatalan Malaysia dan 2 Negara silakan tanyakan via WhatsApp. Daftar via DM Instagram @opentrip_maya atau WhatsApp 0812 2829 0989.",
     tags: ["dp", "down payment", "daftar", "bayar", "pembayaran", "booking"],
   },
   {
@@ -321,7 +307,7 @@ export const FAQ: FaqItem[] = [
   },
   {
     q: "Apakah ada promo Early Bird?",
-    a: "Ya — DP cuma Rp 500 ribu (normal Rp 1.000.000) untuk trip Januari 2027: 2 Negara 14–17 Jan, Singapura 29–31 Jan, dan Malaysia 1–3 Jan. Berlaku sampai 30 Nov 2026, minimal 4 orang berangkat.",
+    a: "Promo Early Bird sudah berakhir 30 Nov 2026. DP normal sekarang Rp 1.000.000 per orang untuk semua paket.",
     tags: ["promo", "early bird", "diskon", "murah"],
   },
   {
